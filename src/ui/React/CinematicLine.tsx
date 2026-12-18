@@ -3,6 +3,7 @@ import Typography from "@mui/material/Typography";
 
 interface IProps {
   text: string;
+  renderText?: (text: string) => React.ReactNode;
   onDone?: () => void;
 }
 
@@ -38,7 +39,7 @@ export function CinematicLine(props: IProps): React.ReactElement {
   return (
     <>
       <Typography>
-        {props.text.slice(0, length)}
+        {props.renderText ? props.renderText(props.text.slice(0, length)) : props.text.slice(0, length)}
         {!done && <span>&#9608;</span>}
       </Typography>
     </>

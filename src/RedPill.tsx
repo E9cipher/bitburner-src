@@ -93,6 +93,8 @@ export function enterBitNode(
 
   if (newBitNode === 6) {
     Router.toPage(Page.BladeburnerCinematic);
+  } else if (newBitNode === 17) {
+    Router.toPage(Page.EndersCinematic);
   } else {
     Router.toPage(Page.Terminal);
   }

@@ -279,3 +279,9 @@ This Source-File grants the following benefits:
 - Level 1: Permanently start with the TOR router and DarkscapeNavigator.exe, and unlock the full dark web on all BitNodes.
 - Level 2: Your charisma level increases job salary and rep gain. Also increases authentication speed by 20%
 - Level 3: Your charisma level increases faction work rep gain. Also increases the xp and money gained from .cache files by 50%.
+
+### BitNode 17: War against The Enders
+
+The time has come. ou have defeated all the Enders' realities, so called BitNodes. But even with all your efforts, The Enders will keep creating more and more BitNodes to keep humans from knowing the truth. Instead of cutting through the branches, you must uproot the entire tree. But there is no guarantee this is going to be an easy task...
+
+In this BitNode, you progressively lose mechanics as you get closer to its end. All your Source-Files get turned into an additive bonus, and a glitch is opened in every city, always in a rift that had already existed. "Had".

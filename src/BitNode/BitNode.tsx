@@ -556,6 +556,18 @@ export function initBitNodes() {
       </>
     ),
   );
+  BitNodes.BitNode17 = new BitNode(
+    17,
+    "War against The Enders",
+    "They are coming",
+    (
+      <>
+        Lorem ipsum dolor sit amet.
+        {upgradeTextForBN(17)}
+      </>
+    ),
+    <>This Source-File grants the following benefits: Nothing</>,
+  );
 }
 
 export const defaultMultipliers = Object.freeze(new BitNodeMultipliers());
@@ -1114,6 +1126,9 @@ export function getBitNodeMultipliers(n: number, lvl: number): BitNodeMultiplier
 
         WorldDaemonDifficulty: 2,
       });
+    }
+    case 17: {
+      return new BitNodeMultipliers({});
     }
     default: {
       throw new Error("Invalid BitNodeN");

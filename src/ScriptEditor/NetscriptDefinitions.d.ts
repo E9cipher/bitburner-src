@@ -6422,6 +6422,15 @@ export interface Grafting {
 }
 
 /**
+ * The Truth, revealed
+ * @remarks
+ * This API is locked until you have access to all Source-File upgrades, which can be obtained later in the game.
+ * It will be very obvious when and how you can obtain this upgrade.
+ * @public
+ */
+export interface Enders {}
+
+/**
  * Skills formulas
  * @public
  */
@@ -10199,6 +10208,24 @@ type ProgramNameEnumType = {
   darkscape: "DarkscapeNavigator.exe";
   stormSeed: "STORM_SEED.exe";
 };
+
+/** @private */
+type MechanicNameEnumType = {
+  Gang: "Gang";
+  Corp: "Corporation";
+  Bladeburner: "Bladeburner";
+  Hacknet: "Hacknet";
+  Hashnet: "Hacknet Servers";
+  Sleeves: "Sleeves";
+  Grafting: "Grafting";
+  Stanek: "Stanek";
+  IPvGO: "IPvGo";
+  Darknet: "Dark Net";
+  StockMarket: "Stock Market";
+};
+
+/** @private */
+type MechanicName = _ValueOf<MechanicNameEnumType>;
 
 /** @public */
 type ProgramName = _ValueOf<ProgramNameEnumType>;

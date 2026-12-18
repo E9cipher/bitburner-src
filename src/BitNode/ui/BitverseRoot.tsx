@@ -12,6 +12,7 @@ import Button from "@mui/material/Button";
 import { CompletedProgramName } from "@enums";
 import { Modal } from "../../ui/React/Modal";
 import { DocumentationLink } from "../../ui/React/DocumentationLink";
+import { canAccessBN17 } from "../../TheEnders/helpers";
 
 const useStyles = makeStyles()(() => ({
   portal: {
@@ -117,6 +118,14 @@ function BitNodePortal(props: IPortalProps): React.ReactElement {
 
       {Settings.DisableASCIIArt && <br />}
     </>
+  );
+}
+
+function BN17Portal({ n, level, flume, destroyedBitNode }: IPortalProps): React.ReactElement {
+  return (
+    (canAccessBN17() && <BitNodePortal n={n} level={level} flume={flume} destroyedBitNode={destroyedBitNode} />) || (
+      <></>
+    )
   );
 }
 
@@ -300,7 +309,7 @@ export function BitverseRoot(props: IProps): React.ReactElement {
       <BitVerseMapRow>    | | |    |  |_/  |/   |   \_  \_|  |    | | |    </BitVerseMapRow>
       <BitVerseMapRow>  O | | | <BitNodePortal n={14} level={n(14)} flume={props.flume} destroyedBitNode={destroyed} />  |  | O__/    |   / \__ |  |  O | | | O  </BitVerseMapRow>
       <BitVerseMapRow>  | | | | |  |  |   /    /|  O  /  \|  |  | | | | |  </BitVerseMapRow>
-      <BitVerseMapRow>O | | |  \|  |  O  /   _/ |    /    O  |  |/  | | | O</BitVerseMapRow>
+      <BitVerseMapRow><BN17Portal n={17} level={n(17)} flume={props.flume} destroyedBitNode={destroyed} /> | | |  \|  |  O  /   _/ |    /    O  |  |/  | | | O</BitVerseMapRow>
       <BitVerseMapRow>| | | |O  /  |  | O   /   |   O   O |  |  \  O| | | |</BitVerseMapRow>
       <BitVerseMapRow>| | |/  \/  / __| | |/ \  |   \   | |__ \  \/  \| | |</BitVerseMapRow>
       <BitVerseMapRow> \| O   |  |_/    |\|   \ <BitNodePortal n={13} level={n(13)} flume={props.flume} destroyedBitNode={destroyed} />    \__|    \_|  |   O |/ </BitVerseMapRow>

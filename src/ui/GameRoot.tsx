@@ -80,6 +80,7 @@ import { DWRoot } from "../DarkNet/DWRoot";
 import { DocumentationPopUp } from "../Documentation/ui/DocumentationPopUp";
 import { CustomPage } from "./CustomPage";
 import { Settings } from "../Settings/Settings";
+import { EndersCinematic } from "../TheEnders/ui/EndersCinematic";
 
 const htmlLocation = location;
 
@@ -272,6 +273,11 @@ export function GameRoot(): React.ReactElement {
     }
     case Page.BladeburnerCinematic: {
       mainPage = <BladeburnerCinematic />;
+      withSidebar = false;
+      break;
+    }
+    case Page.EndersCinematic: {
+      mainPage = <EndersCinematic />;
       withSidebar = false;
       break;
     }

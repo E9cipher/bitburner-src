@@ -35,6 +35,7 @@ export enum SimplePage {
   Job = "Job",
   Work = "Work",
   BladeburnerCinematic = "Bladeburner Cinematic",
+  EndersCinematic = "The Enders Cinematic",
   Loading = "Loading",
   StaneksGift = "Stanek's Gift",
   Recovery = "Recovery",

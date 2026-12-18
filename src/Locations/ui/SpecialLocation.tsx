@@ -43,6 +43,8 @@ import { getDarkscapeNavigator } from "../../DarkNet/effects/effects";
 import { hasDarknetAccess } from "../../DarkNet/utils/darknetAuthUtils";
 import { DarknetConstants } from "../../DarkNet/Constants";
 import { formatMoney } from "../../ui/formatNumber";
+import { shouldRenderBN17Glitch } from "../../TheEnders/helpers";
+import { MechanicNameEnum } from "../../TheEnders/Enums";
 
 interface SpecialLocationProps {
   loc: Location;
@@ -440,22 +442,21 @@ export function SpecialLocation(props: SpecialLocationProps): React.ReactElement
       </>
     );
   }
-
   switch (props.loc.name) {
     case LocationName.NewTokyoVitaLife: {
-      return renderGrafting();
+      return shouldRenderBN17Glitch(MechanicNameEnum.Grafting) ? <RenderGlitch /> : renderGrafting();
     }
     case LocationName.Sector12CityHall: {
-      return <CreateCorporation />;
+      return shouldRenderBN17Glitch(MechanicNameEnum.Corp) ? <RenderGlitch /> : <CreateCorporation />;
     }
     case LocationName.Sector12NSA: {
-      return renderBladeburner();
+      return shouldRenderBN17Glitch(MechanicNameEnum.Bladeburner) ? <RenderGlitch /> : renderBladeburner();
     }
     case LocationName.NewTokyoNoodleBar: {
       return renderNoodleBar();
     }
     case LocationName.ChongqingChurchOfTheMachineGod: {
-      return renderCotMG();
+      return shouldRenderBN17Glitch(MechanicNameEnum.Stanek) ? <RenderGlitch /> : renderCotMG();
     }
     case LocationName.IshimaGlitch: {
       return <RenderGlitch />;
@@ -465,7 +466,9 @@ export function SpecialLocation(props: SpecialLocationProps): React.ReactElement
     }
     case LocationName.Sector12CIA:
     case LocationName.NewTokyoDefComm: {
-      return (
+      return shouldRenderBN17Glitch(MechanicNameEnum.IPvGO) ? (
+        <RenderGlitch />
+      ) : (
         <>
           <br />
           <br />
@@ -475,7 +478,7 @@ export function SpecialLocation(props: SpecialLocationProps): React.ReactElement
       );
     }
     case LocationName.ChongqingShadowedWalkway: {
-      return renderShadowedWalkway();
+      return shouldRenderBN17Glitch(MechanicNameEnum.Darknet) ? <RenderGlitch /> : renderShadowedWalkway();
     }
     case LocationName.Void: {
       // Reserved for special content such as easter eggs.
